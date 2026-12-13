@@ -1,4 +1,3 @@
-"""Modelos SQLAlchemy (semana 3): datos relacionales con integridad."""
 from datetime import datetime, timezone
 
 from sqlalchemy import ForeignKey, String, UniqueConstraint
