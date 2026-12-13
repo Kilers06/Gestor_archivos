@@ -1,4 +1,3 @@
-"""Validación de entrada y serialización de salida con marshmallow (semana 10)."""
 from marshmallow import EXCLUDE, Schema, ValidationError, fields, validate
 
 
