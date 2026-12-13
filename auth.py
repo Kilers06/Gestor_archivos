@@ -1,4 +1,3 @@
-"""JWT con PyJWT (semana 7)."""
 import uuid
 from datetime import datetime, timedelta, timezone
 from functools import wraps
