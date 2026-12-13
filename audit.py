@@ -1,4 +1,3 @@
-"""Todo lo que vive en MongoDB (semana 4): metadatos flexibles y auditoría."""
 from datetime import datetime, timezone
 
 from flask import current_app
