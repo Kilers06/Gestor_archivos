@@ -1,4 +1,3 @@
-"""API REST versionada (semanas 6 y 10)."""
 import time
 
 from flask import Blueprint, g, jsonify, request, send_file
