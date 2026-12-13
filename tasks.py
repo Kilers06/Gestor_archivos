@@ -1,5 +1,4 @@
-"""Procesamiento en segundo plano con asyncio (semana 8) + API externa (semana 9).
-
+"""
 Tras subir un archivo, la petición HTTP responde enseguida y esto corre aparte:
   - hash SHA-256 y extracción de metadatos corren CONCURRENTEMENTE (asyncio.gather)
   - el escaneo necesita el hash, así que va DESPUÉS (dependencia de datos)
