@@ -1,4 +1,3 @@
-"""Interfaz web con plantillas Jinja2 (semana 7). Reutiliza services.py."""
 from flask import (Blueprint, flash, g, make_response, redirect, render_template,
                    request, send_file, url_for)
 
