@@ -1,4 +1,3 @@
-"""Conexiones a las tres bases de datos (semanas 2-5)."""
 import redis
 from pymongo import MongoClient
 from sqlalchemy import create_engine
