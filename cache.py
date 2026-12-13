@@ -1,4 +1,3 @@
-"""Todo lo que vive en KeyDB (semana 5): caché, contadores, TTL."""
 import json
 import secrets
 import time
