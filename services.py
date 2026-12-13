@@ -1,4 +1,3 @@
-"""Lógica de negocio. La usan tanto la API REST (api.py) como la web Jinja (web.py)."""
 import mimetypes
 import os
 import uuid
